@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sistemas-intensivos",
+  "private_key_id": "631d5047d729ac4798e106608d2853c13cd3af4b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCWNVkkumw7o3QP\nvAyFhog7+aQdFAEGzzw5Dkcb4S786CxtjK6jgoWkhiGQPus8tRgnxLDpJ7Px1spG\n7wqS67j9ymhelgJUT1Gd1qMV42swLs/VN9jgAcuXknyGOj6KA3AeHQXUo6WeJivE\ntlsHnx561kr3t2pVLtd/rkA5WNhLA1Ic1c5+js89LCshJYKULEbJ1jQH+pDqo7jT\na6KfKWSlYzjP2s5xGIFAtOtWo41QAwivA8ga96TrcjKXgUQYZDPy2HlNahMPr+il\nDP1I0gY9oGkUhGgci5LqYk+8g/qSXp8PsppF3d2JrUT+/y6iUEEe+JoVAzjdMG71\nzIBxxybdAgMBAAECggEAK6m9THZeYOWuJqbAsw28y0ZRhNxcQgj6lhFG7V1DZePt\nijizSTd3NrCA0CfiBIcVyvWbgWL3pUyNBxqUZcncv/VW6mvLqItYC7wpMwMlFN/+\nrRmrUs5iyqAbz37d0AuYy0AfgkTBr1ukLG3fvzLrTsS9DQ4FfFZ98RELfUAMu5z8\n/ZLylNkUJgsUBboHJfWSya3DObHrKM/9mR9WJLrUfTzlLvfNRBeicjHA+n9vCgVH\n87vfE0rdy80shzi4xWizeQLUjfZrWJ7dxI59F3GjhgRDRtChXCMpG8Pi+zpmLd9U\nIgnFGENZ4YVgu1R4DoivgkfsOfGbOX9VKuD2Fpt5lwKBgQDGgXi+AxEPiScJWdHG\n87XvzG5ZTggY5GMRTkcQrJUnwtnxzmcNixpxXaOWGFpR/CqMINJ6nznymcqohIpO\nSMucwCTFfu3tnHtrq0QGIckzI5Zmd0JBCg0KkovcVV6af34rZZRbgeODws+jPBwq\nOIfsvtZWlzSXk3KdOHlUxJefDwKBgQDBtsqPw0nB5FcFpGM/rNelxD1pcCn/GYpu\nFa6450IHMwZFjKtxq2kz1EGiKKphi7P2Z20qJxpNmWFH/okeTDoThfWkP4n2jQzT\n2LQ6ib8mwfgzcmLFXHaZ07BUp8Hhvxj/q3aXYAN8kA42pPpXIW3kOQKXGrDiAQBB\nH7/iW6gbUwKBgDtAZjQBYlRK0hYec1l5YXMkiEOr4QrdER0XSmsVuKfXp4pf267V\nOJ1iH/QrbLpQFLsjCPCFGpzpfu5yMX5QiEZPrCovSwHD1as7weA6sX3MP5ZyPpp/\nT4k6WPj5mnVvXM/DUFdIHAs2WRgWVynbGed2xy+tjos3/dwkAUNmMwPNAoGAEfcf\n5iFYb9D7eRx7z+X5wffnMiYi3vPBcOA16hQYfY5v4HdhVxNsmE/xHlbjJlTMheel\nqikiOVwmN4UVtmefYzwjQe5anzEJpYQNgvhPcArBOBQ9sMwYe7+0NMWyJ3uPl/aQ\n8w0GhcDecJbwWLBS/r2Czfy9ttgc6+1D4HxbpN0CgYEAkwyQnbqfvpkqaqmx9Flc\nBHqh+o2la/lCC5AuMG71AtPoeteI/iJNCVM+Pin6yj4tiJ2qkmIs+7LywoBF1rHg\n9/P4OOpK2oADpO1O2nC3wBlgzBYSjBt0jBr1c+sojo67Zyokbfrwr5lcEEDxx3mB\naAKx+jO1XGMfaIeZwR4B1o0=\n-----END PRIVATE KEY-----\n",
+  "client_email": "pubsub-producer@sistemas-intensivos.iam.gserviceaccount.com",
+  "client_id": "109101288553614076495",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pubsub-producer%40sistemas-intensivos.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
